@@ -6,7 +6,8 @@ Howlet records step-by-step guides (clicks, typing, page changes and screenshots
 
 ## What Howlet stores
 
-- The guides you record: each step's instruction text, the page address and title, the position of the element you used, and a screenshot of the visible part of the tab.
+- The guides you record: each step's instruction text, the page address and title, the position of the element you used and how to find it again (its place in the page and its label, never what you typed), and a screenshot of the visible part of the tab.
+- The highlight, zoom and masking settings a guide was recorded with, so steps added later match the rest.
 - Your edits: titles, introductions, step text, tips, headings, crops, blurred areas, highlights, arrows, boxes and text labels.
 - Your settings, including the list of sites you never want recorded.
 
@@ -29,6 +30,11 @@ All of this is stored locally in your browser profile (IndexedDB and `chrome.sto
 - Sites on your excluded list are never recorded: no steps, no screenshots.
 - Blurring is applied to the pixels of exported images, so the hidden content can't be recovered from an export. The original screenshot stays in your browser so you can change the blur later; deleting a step or guide deletes its screenshot.
 
+## Adding to a guide later
+
+- **Record more** adds steps to a guide you already have. It records exactly like a new recording (same window rule, same masking, Pause and Stop), using the masking the guide was recorded with or today's settings, whichever masks more.
+- **Retake screenshot** captures one screenshot of the tab you pick, once, after the countdown you chose. On that page Howlet looks for the step's element to place the highlight and blurs private details as above; every filled-in text field is blurred when masking is on, because Howlet can't tell who typed it. The new screenshot is kept on your device until you choose **Use new screenshot** or **Keep current**; the one you don't keep is deleted (after a short Undo window).
+
 ## Exports and backups
 
 HTML, Markdown/ZIP, PDF and copied rich text are created on your device and saved to your downloads folder or clipboard. Where they go next is up to you.
@@ -38,9 +44,11 @@ A **backup** is a single JSON file containing your guides and their screenshots,
 ## Permissions
 
 - **activeTab, scripting**: take screenshots and watch for clicks and typing in the tab you record.
-- **tabs**: follow the recording across tabs in the same window (tab switches, page addresses and titles).
+- **tabs**: follow the recording across tabs in the same window (tab switches, page addresses and titles), and list your open tabs so you can pick one for Record more or Retake screenshot.
 - **storage, unlimitedStorage**: keep guides and screenshots on your device.
-- **Site access (optional)**: asked for when you start recording, so the recorder can keep going when you move to other pages and tabs. Without it, only the page you started on is recorded. You can remove it at any time in `chrome://extensions`.
+- **Site access (optional)**: asked for when you start recording (or use Record more or Retake screenshot in the editor), so the recorder can keep going when you move to other pages and tabs and the editor can capture the tab you pick. Without it, only the page you started on is recorded, and Record more and Retake are started from the Howlet toolbar button on that tab. You can remove it at any time in `chrome://extensions`.
+
+No new permissions were added for Record more or Retake screenshot.
 
 ## Your control
 
