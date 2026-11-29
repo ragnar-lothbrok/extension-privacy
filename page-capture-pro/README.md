@@ -1,8 +1,8 @@
 # Privacy Policy — Page Capture Pro
 
-**Effective date:** November 28, 2026
+**Effective date:** November 29, 2026
 
-Page Capture Pro is a Chrome extension that saves web pages as screenshots, MHTML/HTML files, single self-contained HTML files and ZIP bundles, copies screenshots to the clipboard, and builds side-by-side comparison reports. It can also save just a selected part of a page, let you edit a page before saving it, make a clean print or PDF copy, download a page's images, and save several open tabs at once. This policy explains what the extension does with data.
+Page Capture Pro is a Chrome extension that saves web pages as screenshots, MHTML/HTML files, single self-contained HTML files and ZIP bundles, copies screenshots to the clipboard, and builds side-by-side comparison reports. It can also open a screenshot in its own editor (crop, arrows, boxes, text, blur), save just a selected part of a page, let you edit a page before saving it, make a clean print or PDF copy, download a page's images, and save several open tabs at once. This policy explains what the extension does with data.
 
 ## Summary
 
@@ -14,6 +14,7 @@ To do its job, the extension reads the pages you ask it to capture:
 
 - **The current tab**, only when you click a capture, copy or tool button, choose one of the extension's right-click menu items, or press one of its keyboard shortcuts.
 - **What you select on a page**, when you choose Save selection. Only the selected part (with the styles it needs) goes into the file or screenshot.
+- **The screenshot editor**, a page of the extension itself. A screenshot you open in it is handed over through the extension's own storage in your browser (IndexedDB) and deleted from there as soon as the editor tab has it. Crops, marks and blurred or blacked-out areas are drawn into the image on your computer when you download or copy it; blurred parts are changed in the image pixels, so the original is not in the saved file. Nothing is uploaded.
 - **Edit mode**, which adds a small toolbar to the page you are on. Your edits (removed blocks, highlights, notes, hidden images) change only that tab, are not stored anywhere, and are gone when you reload the page.
 - **Clean print / PDF**, which reads the page you are on to build a clean copy: the article text is picked out on your computer, with no reader service involved. Printing and "Save as PDF" use Chrome's own print dialog.
 - **Download images**, which lists the images of the page you are on and downloads the ones you choose. The images are loaded from the page's own servers, as when you view the page.
@@ -29,10 +30,10 @@ This content is processed in memory and written straight to your Downloads folde
 
 The extension saves only your own preferences and drafts in Chrome's extension storage, so they are still there the next time you open it:
 
-- The on/off state of its options (overlay removal, page assets, capture in a new tab, and which tabs and formats "Save several tabs" uses). Chrome may sync these between your own signed-in browsers, like other extension settings.
+- The on/off state of its options (overlay removal, page assets, editing screenshots before saving, capture in a new tab, and which tabs and formats "Save several tabs" uses). Chrome may sync these between your own signed-in browsers, like other extension settings.
 - The URLs you last typed into Compare and the batch list. These stay on this device only.
 
-It stores no captures, page content or browsing history. Removing the extension deletes this stored data.
+It does not keep captures, page content or browsing history. The only exception is brief: a screenshot on its way to the screenshot editor waits in the extension's IndexedDB until the editor tab opens it (usually under a second) and is then deleted; one the editor never opened (for example, its tab was closed while loading) is removed the next time a screenshot is sent to the editor, once it is more than 10 minutes old. Removing the extension deletes all of this stored data.
 
 ## What the extension does not do
 
@@ -54,7 +55,7 @@ It stores no captures, page content or browsing history. Removing the extension 
 | `storage` | Remember your options and the URLs you last typed, as described above. |
 | Optional site access (`<all_urls>`) | Requested only when you capture a URL in a new tab, run Compare or batch capture, use Go to URL, save a single HTML file, save several tabs, download images as a ZIP, or press "Allow access" in Clean print or Download images, so the extension can capture pages on other sites, read the tabs you chose, and fetch images and fonts hosted on other sites. You can decline it or remove it at any time in `chrome://extensions`. |
 
-Version 2.8 adds no new permissions. Clean print does not use Chrome's debugger permission: printing goes through Chrome's normal print dialog.
+Versions 2.8 and 2.9 add no new permissions; the 2.9 screenshot editor uses only the existing `downloads` permission to save edited images. Clean print does not use Chrome's debugger permission: printing goes through Chrome's normal print dialog.
 
 ## Your files
 
