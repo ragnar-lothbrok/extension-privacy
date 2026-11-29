@@ -1,7 +1,7 @@
 # ReviewGenie — Privacy Policy
 
 **Effective date:** 2026-10-30
-**Extension:** AI Code Review – ReviewGenie: PR, Doc & Ticket Review, Jira Export
+**Extension:** AI Code Review – PR, Design Doc & Ticket Review, Jira Export – ReviewGenie
 **Contact:** `raghunitb@gmail.com`
 
 ReviewGenie is a "Bring Your Own Key" (BYOK) Chrome extension that reviews the documents, tickets and pull requests you open in your browser, using the AI provider **you** configure. We — the publisher of ReviewGenie — do **not** operate a backend, do **not** run analytics, and do **not** receive any of your data.
