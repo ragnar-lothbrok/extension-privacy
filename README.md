@@ -18,5 +18,16 @@ Every one of these extensions works inside your browser. None of them has an acc
 | Proofnook | Private grammar checker, rewriter and summarizer | [Privacy policy](proofnook/) |
 | ReviewGenie | Code, design doc and ticket review | [Privacy policy](reviewgenie/) |
 | Jira Sync | Update the Jira ticket behind a pull request | [Privacy policy](jira-sync/) |
+| Allyscope | Accessibility checker | [Privacy policy](allyscope/) |
+| Hueprobe | Color picker, eyedropper and font finder | [Privacy policy](hueprobe/) |
+| Crumbless | Auto-reject cookie banners | [Privacy policy](crumbless/) |
+| Duskwell | Dark mode for all websites | [Privacy policy](duskwell/) |
+| Glintmark | Web and PDF highlighter with notes | [Privacy policy](glintmark/) |
+| Pictrove | Image downloader | [Privacy policy](pictrove/) |
+| Pagetrim | Print pages without ads, save as PDF | [Privacy policy](pagetrim/) |
+| Pacewell | Video speed controller and skip silence | [Privacy policy](pacewell/) |
+| Tuckaway | Save all tabs for later, free up memory | [Privacy policy](tuckaway/) |
+| Loudnest | Volume booster and equalizer | [Privacy policy](loudnest/) |
+| Stillview | Hide Shorts and recommendations on YouTube | [Privacy policy](stillview/) |
 
 Each policy is also published as a web page at `https://ragnar-lothbrok.github.io/extension-privacy/<extension>/`, for example https://ragnar-lothbrok.github.io/extension-privacy/page-capture-pro/.
