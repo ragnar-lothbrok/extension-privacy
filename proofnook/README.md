@@ -1,6 +1,6 @@
 # Proofnook privacy policy
 
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 Proofnook is a writing helper for Chrome: it proofreads, rewrites, summarizes and translates text. It does all of this on your device.
 
@@ -16,6 +16,7 @@ If the on-device model isn't available on your computer, Proofnook uses its own 
 
 - Your settings (for example the default rewrite style, languages, and sites where the button is turned off).
 - Your personal dictionary.
+- Your saved actions ("My actions"): the name and instruction you typed for each, and its shortcut slot.
 
 These are kept in your browser's extension storage (`chrome.storage.local`) on this device. Text you check, rewrite, summarize or translate is processed in memory and is not stored. Text you send to the workspace from a page is held in session storage until the workspace opens, and cleared when the browser closes.
 
@@ -29,7 +30,7 @@ These are kept in your browser's extension storage (`chrome.storage.local`) on t
 
 ## Permissions
 
-- **storage**: keep your settings and dictionary on this device.
+- **storage**: keep your settings, dictionary and saved actions on this device.
 - **contextMenus**: the right-click menu on selected text.
 - **activeTab, scripting**: when you use the right-click menu or a shortcut, run Proofnook in that tab only.
 - **sidePanel**: the workspace panel.
@@ -38,7 +39,7 @@ These are kept in your browser's extension storage (`chrome.storage.local`) on t
 
 ## Your control
 
-- Settings → *Reset settings*, and remove dictionary words at any time.
+- Settings → *Reset settings*, and remove dictionary words or saved actions at any time.
 - Uninstalling the extension removes all of its data from the browser. Chrome's on-device model is part of Chrome and can be removed by Chrome when disk space runs low.
 
 ## Contact
