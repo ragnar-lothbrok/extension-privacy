@@ -70,4 +70,4 @@ If this policy changes, the new version will be posted here with a new effective
 
 ## Contact
 
-Questions or concerns: please [open an issue](https://github.com/ragnar-lothbrok/pricenudge-privacy/issues) on this repository.
+Questions or concerns: please [open an issue](https://github.com/ragnar-lothbrok/extension-privacy/issues) on this repository.

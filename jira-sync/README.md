@@ -76,8 +76,8 @@ The Extension is a developer tool not directed at children under 13 and does not
 
 Material changes to this policy will be reflected by updating the **Last updated** date at the top of this file. The current version of this policy is always available at its canonical URL:
 
-<https://github.com/ragnar-lothbrok/jira-sync/blob/main/PRIVACY.md>
+<https://ragnar-lothbrok.github.io/extension-privacy/jira-sync/>
 
 ## Contact
 
-For questions about this policy or to report a concern, open an issue at <https://github.com/ragnar-lothbrok/jira-sync/issues>, or contact the maintainer listed in the Chrome Web Store listing.
+For questions about this policy or to report a concern, open an issue at <https://github.com/ragnar-lothbrok/extension-privacy/issues>, or contact the maintainer listed in the Chrome Web Store listing.

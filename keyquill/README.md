@@ -47,4 +47,4 @@ If Keyquill's data practices ever change, this policy will be updated and the da
 
 ## Contact
 
-Questions about this policy can be raised at https://github.com/ragnar-lothbrok/keyquill-privacy/issues.
+Questions about this policy can be raised at https://github.com/ragnar-lothbrok/extension-privacy/issues.

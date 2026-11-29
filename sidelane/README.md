@@ -34,4 +34,4 @@ Settings → *Delete all data* removes every board, task and setting. Uninstalli
 
 ## Contact
 
-Questions about this policy: open an issue at https://github.com/ragnar-lothbrok/sidelane-privacy/issues or use the support link on the Chrome Web Store listing.
+Questions about this policy: open an issue at https://github.com/ragnar-lothbrok/extension-privacy/issues or use the support link on the Chrome Web Store listing.
