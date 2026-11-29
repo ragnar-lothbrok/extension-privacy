@@ -27,6 +27,7 @@ Every one of these extensions works inside your browser. None of them has an acc
 | Pagetrim | Print pages without ads, save as PDF | [Privacy policy](pagetrim/) |
 | Pacewell | Video speed controller and skip silence | [Privacy policy](pacewell/) |
 | Tuckaway | Save all tabs for later, free up memory | [Privacy policy](tuckaway/) |
+| Stowly | Tab saver and session manager with crash recovery | [Privacy policy](stowly/) |
 | Loudnest | Volume booster and equalizer | [Privacy policy](loudnest/) |
 | Stillview | Hide Shorts and recommendations on YouTube | [Privacy policy](stillview/) |
 
