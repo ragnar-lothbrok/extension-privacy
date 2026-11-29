@@ -2,7 +2,7 @@
 
 _Last updated: 2026-11-29_
 
-This policy describes how the **Jira Sync — Pull Requests, Worklog & Story Points** Chrome extension (the "Extension") handles your data.
+This policy describes how the **Jira Sync — Pull Requests, Worklog, Story Points & Workflow Transitions** Chrome extension (the "Extension") handles your data.
 
 ## Summary
 
