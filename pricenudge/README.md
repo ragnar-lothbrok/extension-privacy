@@ -1,8 +1,8 @@
 # PriceNudge Privacy Policy
 
-**Effective date:** 28 November 2026
+**Effective date:** 29 November 2026
 
-PriceNudge is a browser extension that alerts you when a price or number you picked on a web page goes up, down or past a target. This policy explains what the extension handles and where it goes.
+PriceNudge is a browser extension that alerts you when a price or number on a web page (one you picked, or a product you chose to track) goes up, down or past a target. This policy explains what the extension handles and where it goes.
 
 **The short version:** everything stays in your browser. PriceNudge has no account, no servers, no analytics and no ads. We never receive, sell or share your data.
 
@@ -12,7 +12,7 @@ PriceNudge saves only what it needs to run your alerts, in your browser's own ex
 
 | What | Why |
 |---|---|
-| Each alert you create: its name, the page address, the XPath / CSS path of the element you picked, the values it read (baseline, latest, a short list of recent readings for the trend line), your rule, check schedule and quiet time, and when it was last checked or fired | To check the right element on the right page and decide when to alert you |
+| Each alert you create: its name, the page address, the XPath / CSS path of the element you picked (for a product added with **Track this product**: which part of the page's product data to read, such as the product variant, plus a backup path), the values it read (baseline, latest, a short list of recent readings for the trend line), the stock status the page lists for a tracked product, your rule, check schedule and quiet time, and when it was last checked or fired | To check the right price on the right page and decide when to alert you |
 | The last 50 alerts that fired (name, page address, old and new value, % change, time) | To show your alert history |
 | A count of alerts you haven't looked at yet | To show the number on the toolbar icon |
 | The ids of any background tabs open for a check (in temporary session storage, cleared when the browser closes) | To close them again if the extension restarts mid-check |
@@ -21,7 +21,8 @@ None of this is sent to us or anyone else. It is deleted when you delete an aler
 
 ## What PriceNudge reads on web pages
 
-- **Only the element you picked.** On a page that matches one of your alerts, PriceNudge reads the text of the single element you chose and turns it into a number. It does not collect, store or send the rest of the page.
+- **Only what an alert needs.** On a page that matches one of your alerts, PriceNudge reads the text of the single element you chose and turns it into a number. For a product added with Track this product, it reads the price from the product data the shop publishes in the page (see below), and the element only if that data is missing. It does not collect, store or send the rest of the page.
+- **Product data, when you open PriceNudge on a page.** Many shops describe their product inside the page for search engines (JSON-LD, microdata or Open Graph tags). When you open the PriceNudge popup, it reads the price, currency, product name and stock status from that data on the tab you're on, so it can offer one-click tracking and show you the price before you save. This happens inside your browser; nothing is saved unless you click Track this product, and product images are not loaded or stored.
 - **While you pick.** When you start the picker, PriceNudge shows the text of the element under your pointer so you can see what it will read. Nothing is saved until you press Save.
 - **Signed-in pages.** Because checks run inside your own browser, alerts work on pages you are signed in to (for example a brokerage or bank portal). Your passwords, cookies and sign-in details are never read or stored by PriceNudge.
 
@@ -42,9 +43,9 @@ When an alert is scheduled and its page isn't open, PriceNudge opens that page i
 | Storage | Saving your alerts and history on your device |
 | Alarms | Running checks on the schedule you set |
 | Tabs | Finding an already-open page for an alert, and opening / closing a background tab to check a page that isn't open |
-| Scripting | Reading the one picked element on a page, and enabling the picker on tabs that were open before installing |
+| Scripting | Reading the one picked element (or a tracked product's price data) on a page, and enabling the picker on tabs that were open before installing |
 | Notifications | Showing desktop alerts |
-| Access to http and https sites | Alerts can be set on any website you choose; PriceNudge only reads the element you picked on pages that match your alerts |
+| Access to http and https sites | Alerts can be set on any website you choose; PriceNudge only reads the element you picked, or a tracked product's price data, on pages that match your alerts, and the product data of the tab you open the popup on |
 
 ## Sharing and selling
 
