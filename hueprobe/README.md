@@ -1,6 +1,6 @@
 # Hueprobe privacy policy
 
-Last updated: 28 November 2026
+Last updated: 29 November 2026
 
 Hueprobe does not collect, send or sell any data. It has no account, no server, no analytics and makes no network requests.
 
@@ -22,7 +22,7 @@ Hueprobe has no permanent access to any website. It uses Chrome's `activeTab` pe
 When you use it on a page:
 
 - **Colour picker** takes a screenshot of the visible part of the tab so the loupe can show the pixels under the pointer. The screenshot stays in memory in that tab and is thrown away when the picker closes. It is never saved or sent anywhere.
-- **Page, Fonts and Assets tabs** read the computed styles (colours, fonts, gradients) of the page's elements and the addresses of its images and icons, and show them in the popup. Nothing is stored unless you save a palette or a font, and the popup never downloads the page's images.
+- **Page, Fonts and Assets tabs** read the computed styles (colours, fonts, gradients) of the page's elements, including frames from the same site, and the addresses of its images and icons, and show them in the popup. Nothing is stored unless you save a palette or a font, and the popup never downloads the page's images.
 - **Font finder** reads the styles of the text you hover or focus.
 
 Text you copy (colour values, CSS) goes to your clipboard only when you pick a colour or press a copy button.
