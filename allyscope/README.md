@@ -1,6 +1,6 @@
 # Allyscope privacy policy
 
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 Allyscope is an accessibility checker that runs entirely inside your browser.
 
@@ -8,10 +8,12 @@ Allyscope is an accessibility checker that runs entirely inside your browser.
 
 When you run an audit, Allyscope reads the page in that tab (its elements, styles and text) to check it against accessibility guidelines. It only does this for the tab you choose and only when you ask: it has no scripts that run on pages by themselves and no access to sites at install time.
 
+Clicking the toolbar button gives Allyscope access to that one tab. If you start an audit from the side panel or DevTools instead, Allyscope asks you to allow access (to that site, or to all sites when the browser hides the tab's address). You can decline, and you can remove the access at any time on the extensions page. It is only used to run the audits you start.
+
 ## What Allyscope stores
 
 - Your settings (WCAG version, level, which rules are on), in `chrome.storage.local`.
-- The latest report for each tab you audited (the page's address and title, and the elements with issues), in session storage. It is removed when the tab is closed or navigates, and when the browser closes.
+- The latest report for each tab you audited (the page's address and title, the elements with issues, and the page's headings and landmarks), in session storage. It is removed when the tab is closed or navigates, and when the browser closes.
 
 ## What Allyscope does not do
 
