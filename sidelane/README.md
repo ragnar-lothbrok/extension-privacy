@@ -1,12 +1,12 @@
 # Sidelane privacy policy
 
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 Sidelane is a task board extension that works entirely inside your browser.
 
 ## What Sidelane stores
 
-- Your boards, columns, labels and tasks: titles, notes, due dates, checklists, priorities, reminders and archive state.
+- Your boards, columns, labels and tasks: titles, notes, due dates, checklists, priorities, reminders, repeat rules and archive state.
 - For tasks you create from a page, selection or link: that page's address and title, and the text you selected.
 - Your settings (theme, where captured tasks go, badge on or off).
 
