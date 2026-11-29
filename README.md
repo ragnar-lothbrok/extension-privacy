@@ -14,6 +14,7 @@ Every one of these extensions works inside your browser. None of them has an acc
 | PriceNudge | Price tracker and price drop alerts | [Privacy policy](pricenudge/) |
 | Tapewell | Private screen, tab and camera recorder | [Privacy policy](tapewell/) |
 | Howlet | Private step-by-step guide recorder | [Privacy policy](howlet/) |
+| Loadout | Extension manager with profiles and schedules | [Privacy policy](loadout/) |
 | Proofnook | Private grammar checker, rewriter and summarizer | [Privacy policy](proofnook/) |
 | ReviewGenie | Code, design doc and ticket review | [Privacy policy](reviewgenie/) |
 | Jira Sync | Update the Jira ticket behind a pull request | [Privacy policy](jira-sync/) |
