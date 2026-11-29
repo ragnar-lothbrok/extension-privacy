@@ -9,18 +9,18 @@ Every one of these extensions works inside your browser. None of them has an acc
 | Page Capture Pro | Full-page screenshots, offline saves, page comparison | [Privacy policy](page-capture-pro/) |
 | Readmoor | Read later, web highlighter and offline reader | [Privacy policy](readmoor/) |
 | Hushgate | Site blocker and focus mode | [Privacy policy](hushgate/) |
-| Keyquill | Text expander and snippets | [Privacy policy](keyquill/) |
+| Typeloom | Text expander and snippets | [Privacy policy](typeloom/) |
 | Sidelane | Kanban board and to-do list in the side panel | [Privacy policy](sidelane/) |
 | PriceNudge | Price tracker and price drop alerts | [Privacy policy](pricenudge/) |
 | Tapewell | Private screen, tab and camera recorder | [Privacy policy](tapewell/) |
 | Howlet | Private step-by-step guide recorder | [Privacy policy](howlet/) |
-| Loadout | Extension manager with profiles and schedules | [Privacy policy](loadout/) |
+| Plugdeck | Extension manager with profiles and schedules | [Privacy policy](plugdeck/) |
 | Proofnook | Private grammar checker, rewriter and summarizer | [Privacy policy](proofnook/) |
 | ReviewGenie | Code, design doc and ticket review | [Privacy policy](reviewgenie/) |
 | Jira Sync | Update the Jira ticket behind a pull request | [Privacy policy](jira-sync/) |
 | Allyscope | Accessibility checker | [Privacy policy](allyscope/) |
 | Hueprobe | Color picker, eyedropper and font finder | [Privacy policy](hueprobe/) |
-| Crumbless | Auto-reject cookie banners | [Privacy policy](crumbless/) |
+| Declinly | Auto-reject cookie banners | [Privacy policy](declinly/) |
 | Duskwell | Dark mode for all websites | [Privacy policy](duskwell/) |
 | Glintmark | Web and PDF highlighter with notes | [Privacy policy](glintmark/) |
 | Pictrove | Image downloader | [Privacy policy](pictrove/) |
