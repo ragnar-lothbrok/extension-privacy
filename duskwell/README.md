@@ -1,12 +1,12 @@
 # Duskwell privacy policy
 
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 Duskwell is a dark mode extension that works entirely inside your browser.
 
 ## What Duskwell stores
 
-- Your settings: the master switch, default engine, brightness, contrast, sepia, grayscale, "dim images", and schedule.
+- Your settings: the master switch, default engine, colour palette, look (brightness, contrast, saturation, hue, sepia, grayscale, image brightness, grey images, font, bolder text), warm light, reading focus, schedule and the other switches on the settings page.
 - For sites you change: the site's host name (for example `example.com`) with its on/off choice, engine and look.
 - Fixes you make to parts of a site (a CSS selector and the chosen fix) and any custom CSS you add.
 - If you use the sunset-to-sunrise schedule: the latitude and longitude you type in. Sun times are worked out on your device.
@@ -22,7 +22,7 @@ Dark mode has to change how each page looks, and it has to do so before the page
 On each page the script only:
 
 - reads the page's stylesheets and style attributes to work out which colours to change,
-- adds its own style elements and, for the smart engine, adjusts colour values in style attributes (put back exactly when you turn it off),
+- adds its own style elements (and, on pages built from web components, its own stylesheet inside their shadow roots) and, for the smart engine, adjusts colour values in style attributes (all put back exactly when you turn it off),
 - samples a few background colours to tell whether the page is already dark,
 - draws the optional on-page tools you turn on (warm light, reading focus, the page switch and the fix-a-part picker).
 
