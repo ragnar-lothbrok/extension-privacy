@@ -1,13 +1,13 @@
 # Duskwell privacy policy
 
-_Last updated: 29 November 2026_
+_Last updated: 6 December 2026_
 
 Duskwell is a dark mode extension that works entirely inside your browser.
 
 ## What Duskwell stores
 
-- Your settings: the master switch, default engine, colour palette, look (brightness, contrast, saturation, hue, sepia, grayscale, image brightness, grey images, font, bolder text), warm light, reading focus, schedule and the other switches on the settings page.
-- For sites you change: the site's host name (for example `example.com`) with its on/off choice, engine and look.
+- Your settings: the master switch, default engine, colour palette, look (brightness, contrast, saturation, hue, sepia, grayscale, image brightness, grey images), text settings (font, text size, line, letter and word spacing, bolder text), warm light, red light, screen dimmer, reading focus, schedule and the other switches on the settings page.
+- For sites you change: the site's host name (for example `example.com`) with its on/off choice, engine, look and text settings, and the brightness and dimmer you chose to remember for it.
 - Fixes you make to parts of a site (a CSS selector and the chosen fix) and any custom CSS you add.
 - If you use the sunset-to-sunrise schedule: the latitude and longitude you type in. Sun times are worked out on your device.
 - For sites found to be dark already: the host name and the time it was checked, so the next visit starts without a flash.
@@ -24,9 +24,11 @@ On each page the script only:
 - reads the page's stylesheets and style attributes to work out which colours to change,
 - adds its own style elements (and, on pages built from web components, its own stylesheet inside their shadow roots) and, for the smart engine, adjusts colour values in style attributes (all put back exactly when you turn it off),
 - samples a few background colours to tell whether the page is already dark,
-- draws the optional on-page tools you turn on (warm light, reading focus, the page switch and the fix-a-part picker).
+- applies your text settings (font, size and spacing) with its own styles; the built-in dyslexia-friendly font (OpenDyslexic, SIL Open Font License) is loaded from inside the extension, not from the internet,
+- draws the optional on-page tools you turn on (warm light, red light, screen dimmer, reading focus, the page switch and the fix-a-part picker),
+- when you open **reader view** (from the popup, the right-click menu or its shortcut), and only then, reads the article on that page (title, byline, text, links and pictures) to show it in a clean view on top of the page. That copy exists only while the view is open: it isn't stored, and it's thrown away when you go back to the page.
 
-It does not read or keep page text, form contents, passwords, cookies, browsing history or the address of the page beyond its host name for settings. It does not send anything anywhere.
+Apart from reader view, which you open yourself, it does not read page text. It never reads or keeps form contents, passwords, cookies, browsing history or the address of the page beyond its host name for settings. It does not send anything anywhere.
 
 ## What Duskwell does not do
 
@@ -34,7 +36,7 @@ It does not read or keep page text, form contents, passwords, cookies, browsing 
 - No network requests of any kind. Duskwell has no servers and contacts no one.
 - No analytics, telemetry, crash reporting, advertising or tracking.
 - No remote code: everything Duskwell runs ships inside the extension.
-- Permissions: `storage`, `contextMenus` (the optional right-click items), plus the content script described above.
+- Permissions: `storage`, `contextMenus` (the optional right-click items), plus the content script described above. The font files are marked as web-accessible so pages can display the font; they are only reachable through an address that changes every browser session, not through the extension's fixed address.
 
 ## Exports
 
